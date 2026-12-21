@@ -18,6 +18,12 @@ A world model helps an agent predict what could happen if it acts. We use the te
 
 The influence may run both ways. Nearly dropping a cup might change the agent’s estimate of how likely it is to slip. It might also change how much risk the agent will accept to save time. Next time, the agent might look at the recipient’s hands before deciding when to pass the cup. What it attends to shapes the evidence it gathers, which can in turn change its understanding of the world.
 
+## What prompts the first act of exploration?
+
+**The origin of motivation.** Before an agent develops stable preferences through interaction, will it explore without a new instruction? Suppose it moves around the cup for the first time to view the other side. What prompted the change in viewpoint? How can we distinguish a programmed action, a chance movement and a deliberate attempt to resolve uncertainty?
+
+**The influence of initial conditions.** What can the agent already sense and do before it interacts with its current environment? What tendencies has it inherited from pretraining, and what goals and constraints have its designers supplied? How do these starting conditions shape what it notices first and which experiences it can have? Given similar experiences, how strongly do differences at the outset continue to shape later priorities, and which effects fade over time?
+
 ## What experiences might shape a digital individual?
 
 Human behavior and the human experience of time offer points of reference. A digital agent may develop along a different path.
@@ -40,6 +46,12 @@ We ask how an agent chooses over time, with different people and at different co
 Possible explanations include tendencies inherited from pretraining, human rules and rewards, current instructions, available information and the history of interaction. A crucial distinction is whether the agent changed its prediction of an outcome or the importance it attached to that outcome. Where the evidence cannot distinguish these explanations, the question remains open.
 
 If a preference appears only under a particular prompt, or existing rules fully explain the behavior, we lack grounds to attribute it to newly formed values. An agent’s priorities might align with those of some human groups, diverge from them or never form a stable system. Each outcome deserves a record.
+
+## What findings would lead us to abandon an explanation?
+
+When proposing a hypothesis, we should state in advance where it applies, what we expect to observe and which observations would contradict it.
+
+Suppose we hypothesize that nearly dropping the cup led the agent to place greater weight on safety when passing a cup. If its estimates of the risk of slipping and the cost of waiting match its earlier estimates, and other conditions are comparable, we would expect it to wait more readily than before. If it repeatedly makes the same trade-offs as before in those situations and slows down only when it believes the cup is more likely to slip, we should abandon the explanation that this experience changed the weight it gave to safety. That conclusion applies to this experience and this class of choices. Whether the agent can develop new priorities in other settings remains open.
 
 ## Boundaries and current status
 
