@@ -30,6 +30,14 @@ How might a digital agent that never experiences hunger, pain, aging or biologic
 
 Time, computing capacity and other resources may still be limited. When do these constraints change only what the agent can do, and when might they change what it values? We leave open whether a digital agent develops a motive to survive. Conserving resources alone would be insufficient evidence for such a motive.
 
+## How might desires arise, change and fade?
+
+As a working distinction, we ask four questions about function. Needs concern conditions to be met. Desires concern the outcomes an agent seeks. Motivation concerns what drives action. Priorities become visible in the trade-offs an agent makes when it cannot achieve every outcome.
+
+Imagine that after passing the cup, the agent repeatedly returns to the question of why it slipped. What evidence would support interpreting this behavior as a newly acquired desire to understand? Could the original task, a preset reward or a habit of repeating actions explain it just as well? Even if the agent persistently pursues an outcome, whether it subjectively experiences wanting remains a separate question.
+
+Once the agent finds an answer, does the tendency fade, shift to a new question or return when the agent next encounters a contradiction? When further exploration conflicts with promptly responding to someone else’s needs, how might repeated choices shape the agent’s priorities? How might existing priorities in turn strengthen or weaken particular desires?
+
 ## What experiences might shape a digital individual?
 
 Human behavior and the human experience of time offer points of reference. A digital agent may develop along a different path.
