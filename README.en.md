@@ -6,6 +6,8 @@ From digital perception to the formation of values in agents
 
 **If an agent can predict the consequences of an action, how does it decide which consequences matter most?** Digital Perception is an open-source research project. We ask whether a digital agent with a world model can develop relatively stable priorities through long-term interaction and how those priorities might shape what it notices and explores next.
 
+Open research note on this branch · [Can shared experiences give rise to affective bonds in an agent?](docs/affective-bonds.en.md)
+
 ## Starting with perception
 
 Our first goal is to turn the signals humans sense into digital data. These data can help world models learn how those signals relate to actions, objects, and changes in the environment.
