@@ -1,0 +1,48 @@
+# Digital Perception Research Manifesto
+
+[简体中文](research-manifesto.md) · [Project home](../README.en.md) · [Perception research overview](research-overview.en.md)
+
+**Public draft · 22 December 2026**
+
+## How does an agent learn what is worth doing?
+
+Suppose a digital agent continually senses its own state and its surroundings, uses a world model to anticipate the consequences of its actions, and accumulates experience through long-term interaction. Will it develop relatively stable priorities? If so, what will it value, why, and under what conditions might those values change?
+
+Imagine someone saying, “Quick, pass me the cup.” The agent anticipates that passing it immediately will save time, while waiting for the person to free a hand will reduce the risk of dropping it. Two agents could agree exactly on those predictions and still choose differently. Two agents could also both pause. One may put safety first. The other may simply have misheard the request.
+
+**The same predictions can lead to different choices. The same choice can have different explanations.** This is the puzzle that connects digital perception to the study of values.
+
+## From perception to choice and back
+
+A world model helps an agent predict what could happen if it acts. We use the term *priorities* for the ordering an agent repeatedly displays when it cannot obtain every outcome it might want. Only when the relationships among these priorities hold relatively steady across situations do we have grounds to ask whether they form a system of values.
+
+The influence may run both ways. Nearly dropping a cup might change the agent’s estimate of how likely it is to slip. It might also change how much risk the agent will accept to save time. Next time, the agent might look at the recipient’s hands before deciding when to pass the cup. What it attends to shapes the evidence it gathers, which can in turn change its understanding of the world.
+
+## What experiences might shape a digital individual?
+
+Human behavior and the human experience of time offer points of reference. A digital agent may develop along a different path.
+
+- **Self and surroundings.** Vision, sound, touch and force provide external cues. Computational load, conflicting judgments and uncertainty may provide internal signals. Can the agent distinguish the effects of its own actions from those of other actors and changes in the environment?
+- **Emotion and communication.** One individual’s tone, expression and movements become inputs to another. How reliably can an agent infer another’s emotions? Could its own brief reactions or persistent affective states influence attention, memory and judgment? How might speech, action, emotional expression or silence shape the next interaction?
+- **Time and memory.** How might internal states persist or change without new instructions? How could forgetting, sleep-like rest and internal simulation change the influence of past experience? Could two agents with the same starting point develop different habits and preferences through different histories?
+- **Motivation and autonomy.** Can independent sensing, judgment and initiative develop separately? How does an agent weigh its own assessment, human instructions and the interests of others when they conflict? Which choices change with feedback and which persist?
+
+## Who judges the outcome?
+
+The cup arrives quickly. The recipient says “thank you,” but someone beside the table gets splashed. Which feedback shapes the next choice — speed, praise or the cost to someone else? Before the agent acquires its first experience, what already determines whose feedback it notices? How might it account for people who stay silent or experience the consequences much later?
+
+An agent that attends only to signals supporting its prior judgments may develop increasingly stable preferences. We also need to ask whether it encounters contrary evidence and whether that evidence can change its judgments.
+
+## What would count as evidence that values have formed?
+
+We ask how an agent chooses over time, with different people and at different costs. What it says it values, what it actually chooses and what explains that choice are three separate questions.
+
+Possible explanations include tendencies inherited from pretraining, human rules and rewards, current instructions, available information and the history of interaction. A crucial distinction is whether the agent changed its prediction of an outcome or the importance it attached to that outcome. Where the evidence cannot distinguish these explanations, the question remains open.
+
+If a preference appears only under a particular prompt, or existing rules fully explain the behavior, we lack grounds to attribute it to newly formed values. An agent’s priorities might align with those of some human groups, diverge from them or never form a stable system. Each outcome deserves a record.
+
+## Boundaries and current status
+
+Research outcomes remain open. People determine the agent’s permissions, limits and stopping conditions for actions in the real world. Following or declining a single instruction cannot establish autonomy. Describing an internal state cannot by itself establish a subjective experience of time or consciousness.
+
+Digital Perception is at the research design stage. The [existing research overview](research-overview.en.md) asks how a model can learn physical relationships from multiple sensory signals recorded during the same event. Even accurate predictions of contact force would leave open how the agent weighs the consequences of an action. The long-term questions in this manifesto await empirical evidence.

@@ -1,10 +1,14 @@
 # Digital Perception · 数字感知
 
-Digital Senses for World Models
+From digital perception to the formation of values in agents
 
-[简体中文](README.md) · [Research overview](docs/research-overview.en.md)
+[简体中文](README.md) · [Research manifesto](docs/research-manifesto.en.md) · [Research overview](docs/research-overview.en.md)
 
-Digital Perception is an open-source research project to turn the signals humans sense into digital data. The goal is to help world models learn how those signals relate to actions, objects, and changes in the environment.
+**If an agent can predict the consequences of an action, how does it decide which consequences matter most?** Digital Perception is an open-source research project. We ask whether a digital agent with a world model can develop relatively stable priorities through long-term interaction and how those priorities might shape what it notices and explores next.
+
+## Starting with perception
+
+Our first goal is to turn the signals humans sense into digital data. These data can help world models learn how those signals relate to actions, objects, and changes in the environment.
 
 Language models learn from language. Digital Perception explores how world models can also learn from direct observations such as contact, sound, and motion. When you lift a cup, a camera can record how the cup moves, tactile sensors can record contact at the fingertips, and a force sensor can record how the grip changes. Aligning these observations gives a model a way to learn how the same action changes the signals across senses.
 
