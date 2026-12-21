@@ -2,7 +2,7 @@
 
 Digital Senses for World Models
 
-[简体中文](README.md)
+[简体中文](README.md) · [Research overview (Chinese)](docs/research-overview.md)
 
 Digital Perception is an open-source research project to turn the signals humans sense into digital data. The goal is to help world models learn how those signals relate to actions, objects, and changes in the environment.
 

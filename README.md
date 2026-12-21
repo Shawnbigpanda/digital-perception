@@ -2,7 +2,7 @@
 
 面向世界模型的数字感官
 
-[English](README.en.md)
+[English](README.en.md) · [项目研究说明](docs/research-overview.md)
 
 数字感知是一个开源研究项目。我们想把人类感知世界时接收到的多种信号转化为数字数据，让世界模型学习这些信号与动作、物体和环境变化的关系。
 
