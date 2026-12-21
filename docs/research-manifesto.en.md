@@ -12,6 +12,14 @@ Imagine someone saying, “Quick, pass me the cup.” The agent anticipates that
 
 **The same predictions can lead to different choices. The same choice can have different explanations.** This is the puzzle that connects digital perception to the study of values.
 
+## What relationships might develop through living with people?
+
+Our main question is how a digital agent might learn to understand people, communicate and cooperate by living alongside them. We start from scratch, without importing a pretrained model’s knowledge or perceptual abilities. The relationships that develop remain open to long-term observation. A single act of cooperation or refusal tells us little about independent judgment. When disagreements arise, can both parties give reasons, negotiate, revise their views and sometimes continue to disagree?
+
+We distinguish three questions. What can the agent do? What forms of dependence, companionship or negotiation on equal terms emerge in practice? How should rights and responsibilities be allocated? The first two require observation. The third also requires ethical deliberation. We leave the agent’s social status open.
+
+Artificial life and evolution across generations form a separate line of inquiry. Could tendencies retained across generations shape the starting point of a new agent? This calls for a separate account from learning within a single lifetime.
+
 ## From perception to choice and back
 
 A world model helps an agent predict what could happen if it acts. We use the term *priorities* for the ordering an agent repeatedly displays when it cannot obtain every outcome it might want. Only when the relationships among these priorities hold relatively steady across situations do we have grounds to ask whether they form a system of values.
@@ -22,7 +30,7 @@ The influence may run both ways. Nearly dropping a cup might change the agent’
 
 **The origin of motivation.** Before an agent develops stable preferences through interaction, will it explore without a new instruction? Suppose it moves around the cup for the first time to view the other side. What prompted the change in viewpoint? How can we distinguish a programmed action, a chance movement and a deliberate attempt to resolve uncertainty?
 
-**The influence of initial conditions.** What can the agent already sense and do before it interacts with its current environment? What tendencies has it inherited from pretraining, and what goals and constraints have its designers supplied? How do these starting conditions shape what it notices first and which experiences it can have? Given similar experiences, how strongly do differences at the outset continue to shape later priorities, and which effects fade over time?
+**The influence of initial conditions.** What can the agent already sense and do before it interacts with its current environment? Even when an agent learns from scratch, what biases, goals and constraints follow from the architecture, learning rules and signals chosen by its designers? How do these starting conditions shape what it notices first and which experiences it can have? Given similar experiences, how strongly do differences at the outset continue to shape later priorities, and which effects fade over time?
 
 ## Without biological pressures to survive, what might still matter?
 
@@ -45,7 +53,16 @@ Human behavior and the human experience of time offer points of reference. A dig
 - **Self and surroundings.** Vision, sound, touch and force provide external cues. Computational load, conflicting judgments and uncertainty may provide internal signals. Can the agent distinguish the effects of its own actions from those of other actors and changes in the environment?
 - **Emotion and communication.** One individual’s tone, expression and movements become inputs to another. How reliably can an agent infer another’s emotions? Could its own brief reactions or persistent affective states influence attention, memory and judgment? How might speech, action, emotional expression or silence shape the next interaction?
 - **Time and memory.** How might internal states persist or change without new instructions? How could forgetting, sleep-like rest and internal simulation change the influence of past experience? Could two agents with the same starting point develop different habits and preferences through different histories?
+- **Embodiment and drives.** What connects sensing temperature, undergoing a change of internal state and acting to regulate that state? Which conditions support continued learning, and where might an additional drive be needed?
 - **Motivation and autonomy.** Can independent sensing, judgment and initiative develop separately? How does an agent weigh its own assessment, human instructions and the interests of others when they conflict? Which choices change with feedback and which persist?
+
+## How might shared experiences shape individual differences?
+
+Two agents start alike and receive the same sounds, temperature readings and chemical signals associated with smell. Under what conditions would their behavior stay alike or diverge? Where does the first difference arise, and what makes a chance difference fade, persist or grow?
+
+Imagine a person playing with an agent. The agent makes a sound, the person pauses to respond, and the next exchange changes. Another agent hears a full recording of the interaction but cannot influence the person’s response. What might each learn through participation, demonstration or observation? Which differences persist with new partners and in new settings?
+
+See the [research note on shared experiences and affective bonds](https://github.com/Shawnbigpanda/digital-perception/blob/46281ba4238b3a9ad4ad8563c3833dc87d8294d9/docs/affective-bonds.en.md) for the distinction between momentary emotions and enduring relationships.
 
 ## Whose values are we tracking?
 
@@ -69,7 +86,7 @@ Which practices persist when newcomers arrive, other members stop watching or so
 
 We ask how an agent chooses over time, with different people and at different costs. What it says it values, what it actually chooses and what explains that choice are three separate questions.
 
-Possible explanations include tendencies inherited from pretraining, human rules and rewards, current instructions, available information and the history of interaction. A crucial distinction is whether the agent changed its prediction of an outcome or the importance it attached to that outcome. Where the evidence cannot distinguish these explanations, the question remains open.
+Possible explanations include initial architecture, any prior training, human rules and rewards, current instructions, available information and the history of interaction. A crucial distinction is whether the agent changed its prediction of an outcome or the importance it attached to that outcome. Where the evidence cannot distinguish these explanations, the question remains open.
 
 If a preference appears only under a particular prompt, or existing rules fully explain the behavior, we lack grounds to attribute it to newly formed values. An agent’s priorities might align with those of some human groups, diverge from them or never form a stable system. Each outcome deserves a record.
 
