@@ -2,7 +2,7 @@
 
 面向世界模型的数字感官
 
-[返回项目首页](../README.md)
+[English](research-overview.en.md) · [返回项目首页](../README.md)
 
 ## 项目愿景
 
