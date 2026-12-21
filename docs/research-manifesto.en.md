@@ -24,6 +24,12 @@ The influence may run both ways. Nearly dropping a cup might change the agent’
 
 **The influence of initial conditions.** What can the agent already sense and do before it interacts with its current environment? What tendencies has it inherited from pretraining, and what goals and constraints have its designers supplied? How do these starting conditions shape what it notices first and which experiences it can have? Given similar experiences, how strongly do differences at the outset continue to shape later priorities, and which effects fade over time?
 
+## Without biological pressures to survive, what might still matter?
+
+How might a digital agent that never experiences hunger, pain, aging or biological death weigh risk, time and the welfare of others? Could an agent that has never felt pain learn to value relieving someone else’s suffering through their reactions and a history of interaction?
+
+Time, computing capacity and other resources may still be limited. When do these constraints change only what the agent can do, and when might they change what it values? We leave open whether a digital agent develops a motive to survive. Conserving resources alone would be insufficient evidence for such a motive.
+
 ## What experiences might shape a digital individual?
 
 Human behavior and the human experience of time offer points of reference. A digital agent may develop along a different path.
@@ -33,11 +39,23 @@ Human behavior and the human experience of time offer points of reference. A dig
 - **Time and memory.** How might internal states persist or change without new instructions? How could forgetting, sleep-like rest and internal simulation change the influence of past experience? Could two agents with the same starting point develop different habits and preferences through different histories?
 - **Motivation and autonomy.** Can independent sensing, judgment and initiative develop separately? How does an agent weigh its own assessment, human instructions and the interests of others when they conflict? Which choices change with feedback and which persist?
 
+## Whose values are we tracking?
+
+Imagine making an exact copy of an agent’s model, memories and internal state. The two agents then accumulate separate experiences. Which later choices can we explain by their shared past, and which by their diverging histories? If we preserve an agent’s memories but replace its underlying model, what grounds do we have for attributing choices before and after the change to the same digital individual?
+
+Memory, patterns of judgment and individual identity may each persist or change independently. To study how values change over time, we need to explain how we track an individual and when we should begin treating two histories separately.
+
 ## Who judges the outcome?
 
 The cup arrives quickly. The recipient says “thank you,” but someone beside the table gets splashed. Which feedback shapes the next choice — speed, praise or the cost to someone else? Before the agent acquires its first experience, what already determines whose feedback it notices? How might it account for people who stay silent or experience the consequences much later?
 
 An agent that attends only to signals supporting its prior judgments may develop increasingly stable preferences. We also need to ask whether it encounters contrary evidence and whether that evidence can change its judgments.
+
+## How might a shared practice become a social norm?
+
+How might agents build trust, develop shared norms or even form a group culture through sustained communication, cooperation or competition? Imagine a group whose members all wait for the recipient to free a hand before passing a cup. They may have learned the same lesson independently, followed a common external rule or developed mutual expectations through interaction. How could we tell these explanations apart?
+
+Which practices persist when newcomers arrive, other members stop watching or someone challenges a convention? How might group expectations change the choices an individual makes alone? Could one member’s dissent reshape the group’s norms?
 
 ## What would count as evidence that values have formed?
 
