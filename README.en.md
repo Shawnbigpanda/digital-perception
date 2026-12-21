@@ -1,10 +1,12 @@
-# Digital Senses · 数字感觉
+# Digital Perception · 数字感知
+
+Digital Senses for World Models
 
 [简体中文](README.md)
 
-Digital Senses is an open-source research project to turn the signals humans sense into digital data. The goal is to help world models learn how those signals relate to actions, objects, and changes in the environment.
+Digital Perception is an open-source research project to turn the signals humans sense into digital data. The goal is to help world models learn how those signals relate to actions, objects, and changes in the environment.
 
-Language models learn from language. Digital Senses explores how world models can also learn from direct observations such as contact, sound, and motion. When you lift a cup, a camera can record how the cup moves, tactile sensors can record contact at the fingertips, and a force sensor can record how the grip changes. Aligning these observations gives a model a way to learn how the same action changes the signals across senses.
+Language models learn from language. Digital Perception explores how world models can also learn from direct observations such as contact, sound, and motion. When you lift a cup, a camera can record how the cup moves, tactile sensors can record contact at the fingertips, and a force sensor can record how the grip changes. Aligning these observations gives a model a way to learn how the same action changes the signals across senses.
 
 ## Sensing modalities
 
